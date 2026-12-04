@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/github/1483550802.svg)](https://doi.org/10.5281/zenodo.24833824)
 
-Code for the manuscript *Confidence-guided screening of citrus leaf diseases and nutrient deficiencies under field conditions using a vision transformer with offline mobile deployment* (BMC Plant Biology, under review).
+Code for the manuscript *Confidence-guided screening of citrus leaf diseases and nutrient deficiencies under field conditions using a vision transformer with offline mobile deployment* (under review).
 
 The pipeline benchmarks five ImageNet-pretrained torchvision architectures on a nine-class citrus leaf dataset, evaluates ViT-B/16 across three training seeds, applies a confidence-gated decision pathway (primary model, three-seed ensemble, expert referral), re-evaluates ViT-B/16 on a content-based source-grouped partition, and exports the primary checkpoint to ONNX for offline mobile inference.
 
