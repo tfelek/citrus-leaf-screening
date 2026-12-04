@@ -1,0 +1,7 @@
+data/
+outputs/
+outputs_grouped/
+*.pth
+*.onnx
+__pycache__/
+.ipynb_checkpoints/
